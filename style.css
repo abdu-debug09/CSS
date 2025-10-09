@@ -1,5 +1,7 @@
 body{
-    max-width: 600px;
+    max-width: 582px;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
 }
 
 
@@ -11,7 +13,10 @@ body{
 
 .google {
     color:red;
-   
+}
+.network{
+    background-color: #ffffcc;
+}
 
 .header-class {
     max-width: 582px;
@@ -20,7 +25,7 @@ body{
 
 .network-neutrality {
     max-width: 582px;
-    background-color: yellow;
+    background-color: darksalmon;
 }
   
 .vortex {
@@ -34,6 +39,25 @@ body{
 
 
 .lauren {
-    color: black;
+    color:blue;
 }
 
+.privacy-forum {
+    margin-bottom:200px;
+    font-size: 24px;
+    color: rgb(82, 12, 148);
+}
+
+.business {
+    text-align: left;
+    font-size: 24px;
+}
+
+.mastodon {
+    text-align: left;
+    font-size: 24px;
+}
+
+.policy {
+    text-align: left;
+}
